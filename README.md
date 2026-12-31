@@ -162,3 +162,9 @@ All demo accounts share the development password: **`RoadAlert@2026`**
 - **Frontend & Backend Deployment:**
   - Deploy `frontend` to Vercel (build command: `npm run build --workspace=frontend`, output directory: `frontend/dist`, set `VITE_API_BASE_URL`).
   - Deploy `backend` to Render or Railway (start command: `npm run start --workspace=backend`).
+
+---
+
+## 5. License
+
+RoadAlert's own source code is open source under the [MIT License](LICENSE). Third-party libraries, datasets and map data keep their own licenses. In particular, the optional YOLO pipeline uses [Ultralytics](https://github.com/ultralytics/ultralytics) (AGPL-3.0), and the RDD2022 dataset is CC BY-SA 4.0.
